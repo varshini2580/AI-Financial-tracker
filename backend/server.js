@@ -35,9 +35,13 @@ app.use(
         process.env.FRONTEND_URL,
       ].filter(Boolean)
       
-      const isVercel = origin && origin.endsWith(".vercel.app")
-      
-      if (!origin || allowedOrigins.some(o => origin.startsWith(o)) || isVercel) {
+const isVercel = origin?.includes(".vercel.app");
+
+if (
+  !origin ||
+  allowedOrigins.includes(origin) ||
+  isVercel
+)  {
         callback(null, true)
       } else {
         callback(new Error("Not allowed by CORS"))
