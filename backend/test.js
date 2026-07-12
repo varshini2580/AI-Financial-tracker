@@ -1,9 +1,7 @@
 import mongoose from "mongoose";
 
-const uri = "mongodb+srv://varshinimyadam1:expensetracker@cluster0.kfgnygl.mongodb.net/expense_tracker?retryWrites=true&w=majority&appName=Cluster0";
-
 mongoose
-  .connect(uri)
+  .connect(process.env.MONGODB_URI)
   .then(() => {
     console.log("Connected!");
     process.exit(0);
