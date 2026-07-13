@@ -406,7 +406,7 @@ Add screenshots here after deployment.
 
 **Varshini Myadam**
 
-GitHub: https://github.com/myadamvarshini
+GitHub: https://github.com/varshini2580
 
 ---
 
